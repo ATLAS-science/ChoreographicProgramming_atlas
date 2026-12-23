@@ -1,0 +1,16 @@
+# CP 2026, held with PLDI 2026
+# source: https://pldi26.sigplan.org/home/cp-2026 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Eva Graversen {Eva Graversen Dblpbjjxcbbe} [organizer]; Andrew K. Hirsch {Andrew K. Hirsch Dblpbccxcjcb} [organizer]; Dan Plyukhin {Dan Plyukhin Dblpcdcxabbb} [organizer]
+@session Programme | 
+@keynote Interpreters everywhere! | Lindsey Kuper {Lindsey Kuper Dblpbdjxcfdj}
+@talk The Chor of the Message Passing Interface (MPI) | Keith Allen {Keith Allen Dblpeixfiib}; Andrew K. Hirsch {Andrew K. Hirsch Dblpbccxcjcb}
+@talk Towards Quantum Choreographies | Jennifer Paykin {Jennifer Paykin Dblpdjxjdhg}; Joseph P. Near {Joseph P. Near Dblpdjxfdgb}; Christian Skalka {Christian Skalka Dblpahxdiic}
+@talk Pact: A Choreographic Language for Agentic Ecosystems | Kiran Gopinathan {Kiran Gopinathan Dblpcbixhgje}; Jack Feser {Jack Feser Dblpedgxjcdf}; Michelangelo Naim {Michelangelo Naim Dblpcahxecfd}; Zenna Tavares {Zenna Tavares Dblpccjxifee}; Eli Bingham {Eli Bingham Dblpccixidec}
+@talk Towards Choreographic Programming for Consensus Protocols | Michael Zhang {Michael Zhang Dblphcxfcac}; Joshua Gancher {Joshua Gancher Dblpbjdxhbgg}
+@talk Probabilistic Performance of Asynchronous Data-Flow Choreographies | Mako P. Bates {Mako P. Bates Dblpdhcxahea}
+@talk Bushwhacking towards Event-Driven Chorex | Ashton Wiersdorf {Ashton Wiersdorf Dblpdhcxehgj}; Ben Greenman {Ben Greenman Dblpbefxbabe}
+@talk Formalizing the Equivalence between Select-&-Merge and Conclaves-&-MLVs | Mako P. Bates {Mako P. Bates Dblpdhcxahea}; Xueying Qin {Xueying Qin Dblpjexghgh}; Joseph P. Near {Joseph P. Near Dblpdjxfdgb}; Marco Peressotti {Marco Peressotti Dblpbdgxgbfj}
+@talk Parametric Choreographies for Distributed Programming | John Liagouris {John Liagouris Dblpjfxjbha}; Ankush Das {Ankush Das Dblpbgbxcbbb}

@@ -1,0 +1,22 @@
+# Settings of the CP atlas. Read by tools/build_atlas.py.
+id: choreo
+short: "CP"
+name: "International Workshop on Choreographic Programming"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ChoreographicProgramming_atlas
+site: https://atlas-science.github.io/ChoreographicProgramming_atlas/
+intro: >-
+  Every circle is a person who took part in CP, the International Workshop on Choreographic Programming:
+  a workshop on choreographic programming: one text describes the whole dance of many computers, and each computer gets its own steps from it.
+  It met with PLDI in 2024 and 2026.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://pldi24.sigplan.org/home/cp-2024, https://pldi26.sigplan.org/home/cp-2026).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: a meeting in 2025, if there was one.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

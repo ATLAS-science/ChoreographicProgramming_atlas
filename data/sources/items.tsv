@@ -1,0 +1,32 @@
+# One row per programme item of CP. Read by tools/import_items.py.
+year	kind	title	people	source
+2024	session	Organizers		https://pldi24.sigplan.org/home/cp-2024
+2024	talk	Organizing committee	Saverio Giallorenzo [organizer]#146/2078;Lindsey Kuper [organizer]#139/2539;Marco Peressotti [organizer]#136/6159	https://pldi24.sigplan.org/home/cp-2024
+2024	session	Programme		https://pldi24.sigplan.org/home/cp-2024
+2024	keynote	Choreographic Programming: its essence, beauty, and necessity	Fabrizio Montesi#65/3603	https://pldi24.sigplan.org/home/cp-2024
+2024	talk	A Propositional Dynamic Logic for Choreographies	Matteo Acclavio#182/1948;Fabrizio Montesi#65/3603;Marco Peressotti#136/6159	https://pldi24.sigplan.org/home/cp-2024
+2024	talk	Choreographic Programming in Modal Type Theory	Maxim Urschumzew#;Miëtek Bak#	https://pldi24.sigplan.org/home/cp-2024
+2024	talk	Choreographies meet Communication Failures	Eva Graversen#199/2114;Fabrizio Montesi#65/3603;Marco Peressotti#136/6159	https://pldi24.sigplan.org/home/cp-2024
+2024	talk	Corps: A Core Calculus of Hierarchical Choreographic Programming	Andrew K. Hirsch#122/2921	https://pldi24.sigplan.org/home/cp-2024
+2024	talk	Masquerade: Information Flow Control for Choreographies	Michael Piskozub#;Ethan Cecchetti#177/2245;Andrew K. Hirsch#122/2921	https://pldi24.sigplan.org/home/cp-2024
+2024	talk	A Probabilistic Choreography Language for PRISM	Marco Carbone#41/1366;Adele Veschetti#250/3190	https://pldi24.sigplan.org/home/cp-2024
+2024	talk	A Function-as-a-Service Choreographic Programming Language: Examples and Applications	Giuseppe De Palma#280/6947;Saverio Giallorenzo#146/2078;Jacopo Mauro#53/1605;Matteo Trentin#259/1180;Gianluigi Zavattaro#32/1979	https://pldi24.sigplan.org/home/cp-2024
+2024	talk	Exploring Algebraic Placement in Multiparty Languages	George Zakhour#354/1461;Pascal Weisenburger#188/1945;Guido Salvaneschi#14/7915	https://pldi24.sigplan.org/home/cp-2024
+2024	talk	Poroutines: The Essence of Choreographic Programming?	Dan Plyukhin#232/0111	https://pldi24.sigplan.org/home/cp-2024
+2024	talk	We Know I Know You Know; Choreographic Programming With Multicast and Multiply Located Values	Mako P. Bates#372/0740;Joseph P. Near#39/5361	https://pldi24.sigplan.org/home/cp-2024
+2024	talk	ChoRus: Library-Level Choreographic Programming in Rust	Shun Kashiwa#341/5481;Lindsey Kuper#139/2539	https://pldi24.sigplan.org/home/cp-2024
+2024	talk	Klor: Choreographies for the Working Clojurian	Lovro Lugović#305/8036;Sung-Shik Jongmans#91/8340	https://pldi24.sigplan.org/home/cp-2024
+2024	talk	Suki: Choreographed Distributed Dataflow in Rust	Shadaj Laddad#280/8310;Alvin Cheung#16/4915;Joseph M. Hellerstein#h/JosephMHellerstein	https://pldi24.sigplan.org/home/cp-2024
+2024	talk	Toward Verified Library-Level Choreographic Programming with Algebraic Effects	Gan Shen#304/2193;Lindsey Kuper#139/2539	https://pldi24.sigplan.org/home/cp-2024
+2026	session	Organizers		https://pldi26.sigplan.org/home/cp-2026
+2026	talk	Organizing committee	Eva Graversen [organizer]#199/2114;Andrew K. Hirsch [organizer]#122/2921;Dan Plyukhin [organizer]#232/0111	https://pldi26.sigplan.org/home/cp-2026
+2026	session	Programme		https://pldi26.sigplan.org/home/cp-2026
+2026	keynote	Interpreters everywhere!	Lindsey Kuper#139/2539	https://pldi26.sigplan.org/home/cp-2026
+2026	talk	The Chor of the Message Passing Interface (MPI)	Keith Allen#48/5881;Andrew K. Hirsch#122/2921	https://pldi26.sigplan.org/home/cp-2026
+2026	talk	Towards Quantum Choreographies	Jennifer Paykin#39/9376;Joseph P. Near#39/5361;Christian Skalka#07/3882	https://pldi26.sigplan.org/home/cp-2026
+2026	talk	Pact: A Choreographic Language for Agentic Ecosystems	Kiran Gopinathan#218/7694;Jack Feser#436/9235;Michelangelo Naim#207/4253;Zenna Tavares#229/8544;Eli Bingham#228/8342	https://pldi26.sigplan.org/home/cp-2026
+2026	talk	Towards Choreographic Programming for Consensus Protocols	Michael Zhang#72/5202;Joshua Gancher#193/7166	https://pldi26.sigplan.org/home/cp-2026
+2026	talk	Probabilistic Performance of Asynchronous Data-Flow Choreographies	Mako P. Bates#372/0740	https://pldi26.sigplan.org/home/cp-2026
+2026	talk	Bushwhacking towards Event-Driven Chorex	Ashton Wiersdorf#372/4769;Ben Greenman#145/1014	https://pldi26.sigplan.org/home/cp-2026
+2026	talk	Formalizing the Equivalence between Select-&-Merge and Conclaves-&-MLVs	Mako P. Bates#372/0740;Xueying Qin#94/6767;Joseph P. Near#39/5361;Marco Peressotti#136/6159	https://pldi26.sigplan.org/home/cp-2026
+2026	talk	Parametric Choreographies for Distributed Programming	John Liagouris#95/9170;Ankush Das#161/2111	https://pldi26.sigplan.org/home/cp-2026
