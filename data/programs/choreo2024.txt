@@ -1,0 +1,22 @@
+# CP 2024 (1st CP), held with PLDI 2024
+# source: https://pldi24.sigplan.org/home/cp-2024 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Saverio Giallorenzo {Saverio Giallorenzo Dblpbegxcahi} [organizer]; Lindsey Kuper {Lindsey Kuper Dblpbdjxcfdj} [organizer]; Marco Peressotti {Marco Peressotti Dblpbdgxgbfj} [organizer]
+@session Programme | 
+@keynote Choreographic Programming: its essence, beauty, and necessity | Fabrizio Montesi {Fabrizio Montesi Dblpgfxdgad}
+@talk A Propositional Dynamic Logic for Choreographies | Matteo Acclavio {Matteo Acclavio Dblpbicxbjei}; Fabrizio Montesi {Fabrizio Montesi Dblpgfxdgad}; Marco Peressotti {Marco Peressotti Dblpbdgxgbfj}
+@talk Choreographic Programming in Modal Type Theory | Maxim Urschumzew; Miëtek Bak
+@talk Choreographies meet Communication Failures | Eva Graversen {Eva Graversen Dblpbjjxcbbe}; Fabrizio Montesi {Fabrizio Montesi Dblpgfxdgad}; Marco Peressotti {Marco Peressotti Dblpbdgxgbfj}
+@talk Corps: A Core Calculus of Hierarchical Choreographic Programming | Andrew K. Hirsch {Andrew K. Hirsch Dblpbccxcjcb}
+@talk Masquerade: Information Flow Control for Choreographies | Michael Piskozub; Ethan Cecchetti {Ethan Cecchetti Dblpbhhxccef}; Andrew K. Hirsch {Andrew K. Hirsch Dblpbccxcjcb}
+@talk A Probabilistic Choreography Language for PRISM | Marco Carbone {Marco Carbone Dblpebxbdgg}; Adele Veschetti {Adele Veschetti Dblpcfaxdbja}
+@talk A Function-as-a-Service Choreographic Programming Language: Examples and Applications | Giuseppe De Palma {Giuseppe De Palma Dblpciaxgjeh}; Saverio Giallorenzo {Saverio Giallorenzo Dblpbegxcahi}; Jacopo Mauro {Jacopo Mauro Dblpfdxbgaf}; Matteo Trentin {Matteo Trentin Dblpcfjxbbia}; Gianluigi Zavattaro {Gianluigi Zavattaro Dblpdcxbjhj}
+@talk Exploring Algebraic Placement in Multiparty Languages | George Zakhour {George Zakhour Dblpdfexbegb}; Pascal Weisenburger {Pascal Weisenburger Dblpbiixbjef}; Guido Salvaneschi {Guido Salvaneschi Dblpbexhjbf}
+@talk Poroutines: The Essence of Choreographic Programming? | Dan Plyukhin {Dan Plyukhin Dblpcdcxabbb}
+@talk We Know I Know You Know; Choreographic Programming With Multicast and Multiply Located Values | Mako P. Bates {Mako P. Bates Dblpdhcxahea}; Joseph P. Near {Joseph P. Near Dblpdjxfdgb}
+@talk ChoRus: Library-Level Choreographic Programming in Rust | Shun Kashiwa {Shun Kashiwa Dblpdebxfeib}; Lindsey Kuper {Lindsey Kuper Dblpbdjxcfdj}
+@talk Klor: Choreographies for the Working Clojurian | Lovro Lugović {Lovro Lugović Dblpdafxiadg}; Sung-Shik Jongmans {Sung-Shik Jongmans Dblpjbxidea}
+@talk Suki: Choreographed Distributed Dataflow in Rust | Shadaj Laddad {Shadaj Laddad Dblpciaxidba}; Alvin Cheung {Alvin Cheung Dblpbgxejbf}; Joseph M. Hellerstein {Joseph M. Hellerstein Dblphxjosephmhellerstein}
+@talk Toward Verified Library-Level Choreographic Programming with Algebraic Effects | Gan Shen {Gan Shen Dblpdaexcbjd}; Lindsey Kuper {Lindsey Kuper Dblpbdjxcfdj}

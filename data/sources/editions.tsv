@@ -1,0 +1,4 @@
+# One row per edition of CP. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2024	1	pldi	June 24, 2024	Copenhagen, Denmark	https://pldi24.sigplan.org/home/cp-2024
+2	2026	0	pldi	June 16, 2026	Boulder, CO, USA	https://pldi26.sigplan.org/home/cp-2026

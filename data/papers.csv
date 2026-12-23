@@ -1,0 +1,31 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,session,Organizers,,,,choreo2024.txt
+1,2024,talk,Organizing committee,Saverio Giallorenzo (organizer); Lindsey Kuper (organizer); Marco Peressotti (organizer),Organizers,,choreo2024.txt
+1,2024,session,Programme,,,,choreo2024.txt
+1,2024,keynote,"Choreographic Programming: its essence, beauty, and necessity",Fabrizio Montesi,Programme,,choreo2024.txt
+1,2024,talk,A Propositional Dynamic Logic for Choreographies,Matteo Acclavio; Fabrizio Montesi; Marco Peressotti,Programme,,choreo2024.txt
+1,2024,talk,Choreographic Programming in Modal Type Theory,Maxim Urschumzew; Miëtek Bak,Programme,,choreo2024.txt
+1,2024,talk,Choreographies meet Communication Failures,Eva Graversen; Fabrizio Montesi; Marco Peressotti,Programme,,choreo2024.txt
+1,2024,talk,Corps: A Core Calculus of Hierarchical Choreographic Programming,Andrew K. Hirsch,Programme,,choreo2024.txt
+1,2024,talk,Masquerade: Information Flow Control for Choreographies,Michael Piskozub; Ethan Cecchetti; Andrew K. Hirsch,Programme,,choreo2024.txt
+1,2024,talk,A Probabilistic Choreography Language for PRISM,Marco Carbone; Adele Veschetti,Programme,,choreo2024.txt
+1,2024,talk,A Function-as-a-Service Choreographic Programming Language: Examples and Applications,Giuseppe De Palma; Saverio Giallorenzo; Jacopo Mauro; Matteo Trentin; Gianluigi Zavattaro,Programme,,choreo2024.txt
+1,2024,talk,Exploring Algebraic Placement in Multiparty Languages,George Zakhour; Pascal Weisenburger; Guido Salvaneschi,Programme,,choreo2024.txt
+1,2024,talk,Poroutines: The Essence of Choreographic Programming?,Dan Plyukhin,Programme,,choreo2024.txt
+1,2024,talk,We Know I Know You Know; Choreographic Programming With Multicast and Multiply Located Values,Mako P. Bates; Joseph P. Near,Programme,,choreo2024.txt
+1,2024,talk,ChoRus: Library-Level Choreographic Programming in Rust,Shun Kashiwa; Lindsey Kuper,Programme,,choreo2024.txt
+1,2024,talk,Klor: Choreographies for the Working Clojurian,Lovro Lugović; Sung-Shik Jongmans,Programme,,choreo2024.txt
+1,2024,talk,Suki: Choreographed Distributed Dataflow in Rust,Shadaj Laddad; Alvin Cheung; Joseph M. Hellerstein,Programme,,choreo2024.txt
+1,2024,talk,Toward Verified Library-Level Choreographic Programming with Algebraic Effects,Gan Shen; Lindsey Kuper,Programme,,choreo2024.txt
+2,2026,session,Organizers,,,,choreo2026.txt
+2,2026,talk,Organizing committee,Eva Graversen (organizer); Andrew K. Hirsch (organizer); Dan Plyukhin (organizer),Organizers,,choreo2026.txt
+2,2026,session,Programme,,,,choreo2026.txt
+2,2026,keynote,Interpreters everywhere!,Lindsey Kuper,Programme,,choreo2026.txt
+2,2026,talk,The Chor of the Message Passing Interface (MPI),Keith Allen; Andrew K. Hirsch,Programme,,choreo2026.txt
+2,2026,talk,Towards Quantum Choreographies,Jennifer Paykin; Joseph P. Near; Christian Skalka,Programme,,choreo2026.txt
+2,2026,talk,Pact: A Choreographic Language for Agentic Ecosystems,Kiran Gopinathan; Jack Feser; Michelangelo Naim; Zenna Tavares; Eli Bingham,Programme,,choreo2026.txt
+2,2026,talk,Towards Choreographic Programming for Consensus Protocols,Michael Zhang; Joshua Gancher,Programme,,choreo2026.txt
+2,2026,talk,Probabilistic Performance of Asynchronous Data-Flow Choreographies,Mako P. Bates,Programme,,choreo2026.txt
+2,2026,talk,Bushwhacking towards Event-Driven Chorex,Ashton Wiersdorf; Ben Greenman,Programme,,choreo2026.txt
+2,2026,talk,Formalizing the Equivalence between Select-&-Merge and Conclaves-&-MLVs,Mako P. Bates; Xueying Qin; Joseph P. Near; Marco Peressotti,Programme,,choreo2026.txt
+2,2026,talk,Parametric Choreographies for Distributed Programming,John Liagouris; Ankush Das,Programme,,choreo2026.txt
